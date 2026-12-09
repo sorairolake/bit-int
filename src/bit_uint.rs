@@ -151,7 +151,7 @@ mod tests {
     }
 
     #[test]
-    fn size_of() {
+    fn size_of_bit_uint() {
         assert_eq!(size_of::<BitU8::<7>>(), size_of::<u8>());
         assert_eq!(size_of::<BitU16::<15>>(), size_of::<u16>());
         assert_eq!(size_of::<BitU32::<31>>(), size_of::<u32>());
@@ -161,7 +161,7 @@ mod tests {
     }
 
     #[test]
-    fn align_of() {
+    fn align_of_bit_uint() {
         assert_eq!(align_of::<BitU8::<7>>(), align_of::<u8>());
         assert_eq!(align_of::<BitU16::<15>>(), align_of::<u16>());
         assert_eq!(align_of::<BitU32::<31>>(), align_of::<u32>());
