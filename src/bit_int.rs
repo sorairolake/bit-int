@@ -180,7 +180,7 @@ mod tests {
     }
 
     #[test]
-    fn size_of() {
+    fn size_of_bit_int() {
         assert_eq!(size_of::<BitI8::<7>>(), size_of::<i8>());
         assert_eq!(size_of::<BitI16::<15>>(), size_of::<i16>());
         assert_eq!(size_of::<BitI32::<31>>(), size_of::<i32>());
@@ -190,7 +190,7 @@ mod tests {
     }
 
     #[test]
-    fn align_of() {
+    fn align_of_bit_int() {
         assert_eq!(align_of::<BitI8::<7>>(), align_of::<i8>());
         assert_eq!(align_of::<BitI16::<15>>(), align_of::<i16>());
         assert_eq!(align_of::<BitI32::<31>>(), align_of::<i32>());
